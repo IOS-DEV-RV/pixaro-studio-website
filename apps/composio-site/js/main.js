@@ -570,6 +570,56 @@
     });
   }
 
+  // ── 13. SCREENSHOT LIGHTBOX MODAL ─────────────────────────────────
+  const lightbox = document.getElementById('imageLightbox');
+  const lightboxImg = document.getElementById('lightboxImg');
+  const lightboxCaption = document.getElementById('lightboxCaption');
+  const lightboxClose = document.getElementById('lightboxClose');
+  let lastFocusedTrigger = null;
+
+  function openLightbox(src, alt, caption, trigger) {
+    if (!lightbox || !lightboxImg) return;
+    lastFocusedTrigger = trigger || null;
+    lightboxImg.src = src;
+    lightboxImg.alt = alt || '';
+    if (lightboxCaption) lightboxCaption.textContent = caption || '';
+    lightbox.classList.add('open');
+    lightbox.setAttribute('aria-hidden', 'false');
+    document.body.style.overflow = 'hidden';
+    if (lightboxClose) lightboxClose.focus();
+  }
+
+  function closeLightbox() {
+    if (!lightbox || !lightbox.classList.contains('open')) return;
+    lightbox.classList.remove('open');
+    lightbox.setAttribute('aria-hidden', 'true');
+    document.body.style.overflow = '';
+    if (lastFocusedTrigger) lastFocusedTrigger.focus();
+  }
+
+  document.querySelectorAll('[data-lightbox-src]').forEach((btn) => {
+    btn.addEventListener('click', () => {
+      openLightbox(
+        btn.getAttribute('data-lightbox-src'),
+        btn.getAttribute('data-lightbox-alt'),
+        btn.getAttribute('data-lightbox-caption'),
+        btn
+      );
+    });
+  });
+
+  if (lightboxClose) {
+    lightboxClose.addEventListener('click', closeLightbox);
+  }
+  if (lightbox) {
+    lightbox.addEventListener('click', (e) => {
+      if (e.target === lightbox) closeLightbox();
+    });
+  }
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape') closeLightbox();
+  });
+
   // ── INITIAL RENDER ────────────────────────────────────────────────
   renderGoal('maintain');
   renderWeightChart('30d');

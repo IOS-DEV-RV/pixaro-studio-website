@@ -124,14 +124,14 @@
             <div class="hero__stage-glow" aria-hidden="true"></div>
 
             <div class="iphone-frame hero__phone hero__phone--left">
-              <div class="iphone-frame__screen">
-                <img src="assets/feature-library-screen-v4.png" alt="COMPOSIO saved product history screen" />
+              <div class="iphone-frame__screen iphone-frame__screen--full">
+                <img src="assets/03-composio-history.png" alt="COMPOSIO saved product history screen showing previously scanned items and quality scores" />
               </div>
             </div>
 
             <div class="iphone-frame hero__phone hero__phone--center">
-              <div class="iphone-frame__screen">
-                <img src="assets/feature-detail-screen.png" alt="COMPOSIO product label analysis and nutrition screen" />
+              <div class="iphone-frame__screen iphone-frame__screen--full">
+                <img src="assets/01-product-analysis-fellholm-oat-crisp.png" alt="COMPOSIO product label analysis screen for Fellholm Bakehouse Oat Crisp with nutrition facts and quality score" />
               </div>
             </div>
 
@@ -205,27 +205,55 @@
 
         <div class="scanner-layout">
           <div class="scanner-visual reveal">
-            <div class="float-pill float-pill--top">
-              <span class="float-pill__dot float-pill__dot--green"></span>
-              <div>
-                <span class="float-pill__val">84 / 100</span>
-                <span class="float-pill__lbl">Product quality score</span>
-              </div>
+            <div class="scanner-phones">
+              <div class="scanner-phones__glow" aria-hidden="true"></div>
+
+              <figure class="scanner-phone-item scanner-phone-item--primary">
+                <button
+                  type="button"
+                  class="scanner-shot-btn"
+                  data-lightbox-src="assets/01-product-analysis-fellholm-oat-crisp.png"
+                  data-lightbox-alt="COMPOSIO Product Analysis screen for Fellholm Bakehouse Oat Crisp — Golden Roast showing nutrition facts per 100 g, manufacturer details, and quality score"
+                  data-lightbox-caption="Product Analysis — Fellholm Bakehouse Oat Crisp (nutrition facts, manufacturer details &amp; quality score)"
+                  aria-label="Open full-size preview of Product Analysis screen"
+                >
+                  <div class="iphone-frame scanner-visual__phone">
+                    <div class="iphone-frame__screen iphone-frame__screen--full">
+                      <img src="assets/01-product-analysis-fellholm-oat-crisp.png" alt="COMPOSIO Product Analysis screen for Fellholm Bakehouse Oat Crisp — Golden Roast showing nutrition facts per 100 g, manufacturer details, and quality score" loading="lazy" />
+                    </div>
+                  </div>
+                </button>
+                <figcaption class="scanner-phone-item__caption">
+                  <span class="scanner-phone-item__title">Product Analysis</span>
+                  <span class="scanner-phone-item__sub">Nutrition facts, calories, manufacturer &amp; quality score</span>
+                </figcaption>
+              </figure>
+
+              <figure class="scanner-phone-item scanner-phone-item--secondary">
+                <button
+                  type="button"
+                  class="scanner-shot-btn"
+                  data-lightbox-src="assets/02-ingredient-analysis-fellholm-oat-crisp.png"
+                  data-lightbox-alt="COMPOSIO Ingredient Analysis screen for Fellholm Bakehouse Oat Crisp showing individual ingredients, safety classifications, and full ingredient text"
+                  data-lightbox-caption="Ingredient Analysis — Fellholm Bakehouse Oat Crisp (individual ingredients &amp; safety classifications)"
+                  aria-label="Open full-size preview of Ingredient Analysis screen"
+                >
+                  <div class="iphone-frame scanner-visual__phone">
+                    <div class="iphone-frame__screen iphone-frame__screen--full">
+                      <img src="assets/02-ingredient-analysis-fellholm-oat-crisp.png" alt="COMPOSIO Ingredient Analysis screen for Fellholm Bakehouse Oat Crisp showing individual ingredients, safety classifications, and full ingredient text" loading="lazy" />
+                    </div>
+                  </div>
+                </button>
+                <figcaption class="scanner-phone-item__caption">
+                  <span class="scanner-phone-item__title">Ingredient Analysis</span>
+                  <span class="scanner-phone-item__sub">Individual ingredients, safety status &amp; full list</span>
+                </figcaption>
+              </figure>
             </div>
 
-            <div class="iphone-frame scanner-visual__phone">
-              <div class="iphone-frame__screen">
-                <img src="assets/feature-detail-screen.png" alt="COMPOSIO real product detail analysis screen" loading="lazy" />
-              </div>
-            </div>
-
-            <div class="float-pill float-pill--bottom">
-              <span class="float-pill__dot float-pill__dot--blue"></span>
-              <div>
-                <span class="float-pill__val">Per 100 g &amp; Serving</span>
-                <span class="float-pill__lbl">Calories · Macros · Sugar · Salt</span>
-              </div>
-            </div>
+            <p class="scanner-visual__note">
+              Two views of the same product — <strong>Fellholm Bakehouse Oat Crisp</strong> (visual analysis example).
+            </p>
           </div>
 
           <!-- Interactive Product Analysis Demo Card -->
@@ -374,14 +402,23 @@
         </div>
 
         <!-- 7.1 Personal Nutrition Goals & 7.2 Daily Calorie Tracking -->
-        <div class="diet-top-grid">
-          <div class="glass-card reveal">
+        <div class="diet-showcase-layout">
+          <div class="diet-showcase__visual reveal">
+            <div class="diet-showcase__glow" aria-hidden="true"></div>
+            <div class="iphone-frame diet-showcase__phone">
+              <div class="iphone-frame__screen iphone-frame__screen--full">
+                <img src="assets/nutrition-dashboard-filled.png" alt="COMPOSIO Nutrition dashboard showing daily calories, remaining target, protein, fats, carbs, weight goal progress, and populated meal diary" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card reveal reveal--delay-1">
             <div class="meal-header">
               <h3 class="meal-title">Personal Nutrition Goals &amp; Daily Target</h3>
               <span class="demo-badge">Interactive Goal Demo</span>
             </div>
             <p class="section-lead" style="font-size:14.5px;">
-              Configure your personal profile and select your goal. COMPOSIO calculates a tailored daily calorie target and macronutrient breakdown — switch goals below to see how targets adapt.
+              Configure your personal profile and select your goal. COMPOSIO tracks daily calories, remaining intake, protein, fat and carbohydrate progress, recorded meals throughout the day, and weight progress toward your target.
             </p>
 
             <div class="goal-switcher" role="group" aria-label="Select nutrition goal">
@@ -451,9 +488,11 @@
               <span class="profile-pill">Metric / Imperial Units</span>
             </div>
           </div>
+        </div>
 
-          <!-- 7.3 Food Scanner — Interactive Meal Calculator -->
-          <div class="glass-card reveal reveal--delay-1" data-tab-group>
+        <!-- 7.3 Food Scanner — Interactive Meal Calculator -->
+        <div class="diet-showcase-layout diet-showcase-layout--reverse">
+          <div class="glass-card reveal" data-tab-group>
             <div class="meal-header">
               <div>
                 <span class="eyebrow" style="margin-bottom:8px;">Food Scanner · Know What's on Your Plate</span>
@@ -516,6 +555,15 @@
 
             <p class="disclaimer-note">Illustrative browser calculator — not connected to a live AI service. Adjust weight or toggle ingredients to preview how COMPOSIO recalculates meal macros proportionally.</p>
           </div>
+
+          <div class="diet-showcase__visual reveal reveal--delay-1">
+            <div class="diet-showcase__glow" aria-hidden="true"></div>
+            <div class="iphone-frame diet-showcase__phone">
+              <div class="iphone-frame__screen iphone-frame__screen--473">
+                <img src="assets/food-scanner-result.png" alt="COMPOSIO Food Scanner Result screen showing Chicken quinoa bowl with avocado, calories per serving and per 100 g, proteins, fats, carbs, sugars, fiber, salt, dish weight control, remaining daily calories, and Health score" loading="lazy" />
+              </div>
+            </div>
+          </div>
         </div>
 
         <!-- 5-Step Food Scanner Flow -->
@@ -527,6 +575,73 @@
             <div class="flow-step"><div class="flow-step__num">STEP 03</div><div class="flow-step__txt">Review calories, protein, fats, carbs, sugars, fiber, and salt.</div></div>
             <div class="flow-step"><div class="flow-step__num">STEP 04</div><div class="flow-step__txt">Adjust portion weight or edit detected ingredients.</div></div>
             <div class="flow-step"><div class="flow-step__num">STEP 05</div><div class="flow-step__txt">Save to your daily food diary and update remaining calories.</div></div>
+          </div>
+        </div>
+
+        <!-- 7.3b Meal Composition & Benefits -->
+        <div class="meal-detail-section reveal" id="meal-details">
+          <div class="meal-detail-head">
+            <span class="eyebrow">Meal Composition &amp; Benefits</span>
+            <h3 class="section-title" style="font-size:clamp(24px,3vw,36px);margin-bottom:10px;">Explore Every Meal in Detail</h3>
+            <p class="section-lead" style="font-size:15.5px;">
+              Go beyond calories. Understand what's in your meal, how each ingredient contributes to its nutritional value, and how it fits your personal nutrition goals.
+            </p>
+          </div>
+
+          <div class="meal-detail-grid">
+            <article class="glass-card meal-detail-card">
+              <div class="meal-detail-card__media">
+                <div class="meal-detail-card__glow" aria-hidden="true"></div>
+                <button
+                  class="meal-detail-shot-btn"
+                  type="button"
+                  data-lightbox-src="assets/meal-composition.png"
+                  data-lightbox-alt="COMPOSIO Meal Composition screen showing individual dish ingredients, gram quantities, calories, macros, key benefits and dietary notes"
+                  data-lightbox-caption="Meal Composition — ingredients, quantities, calories and macros"
+                  aria-label="Open full-size preview of Meal Composition screen"
+                >
+                  <div class="iphone-frame meal-detail-phone">
+                    <div class="iphone-frame__screen iphone-frame__screen--full">
+                      <img src="assets/meal-composition.png" alt="COMPOSIO Meal Composition screen showing individual dish ingredients, gram quantities, calories, macros, key benefits and dietary notes" loading="lazy" />
+                    </div>
+                  </div>
+                  <span class="meal-detail-zoom">Tap to enlarge</span>
+                </button>
+              </div>
+              <div class="meal-detail-card__body">
+                <h4 class="meal-detail-card__title">Meal Composition</h4>
+                <p class="meal-detail-card__desc">
+                  See exactly what's on your plate. Review individual ingredients, their quantities, calories and macronutrient contribution. Add or adjust ingredients to refine your meal analysis.
+                </p>
+              </div>
+            </article>
+
+            <article class="glass-card meal-detail-card">
+              <div class="meal-detail-card__media">
+                <div class="meal-detail-card__glow" aria-hidden="true"></div>
+                <button
+                  class="meal-detail-shot-btn"
+                  type="button"
+                  data-lightbox-src="assets/meal-benefits.png"
+                  data-lightbox-alt="COMPOSIO Benefits and Recommendations screen showing Health Score, key nutritional benefits, contribution to daily protein, fat and carb targets, and dietary recommendations"
+                  data-lightbox-caption="Benefits &amp; Recommendations — health score, daily contribution and tips"
+                  aria-label="Open full-size preview of Benefits and Recommendations screen"
+                >
+                  <div class="iphone-frame meal-detail-phone">
+                    <div class="iphone-frame__screen iphone-frame__screen--full">
+                      <img src="assets/meal-benefits.png" alt="COMPOSIO Benefits and Recommendations screen showing Health Score, key nutritional benefits, contribution to daily protein, fat and carb targets, and dietary recommendations" loading="lazy" />
+                    </div>
+                  </div>
+                  <span class="meal-detail-zoom">Tap to enlarge</span>
+                </button>
+              </div>
+              <div class="meal-detail-card__body">
+                <h4 class="meal-detail-card__title">Benefits &amp; Recommendations</h4>
+                <p class="meal-detail-card__desc">
+                  Understand the nutritional value of your meal. Explore its health score, key benefits, contribution to your daily protein, fat and carbohydrate targets, and recommendations based on your nutrition goals.
+                </p>
+              </div>
+            </article>
           </div>
         </div>
 
@@ -850,12 +965,22 @@
         </div>
 
         <div class="history-layout">
-          <div class="reveal">
-            <div class="iphone-frame history-phone">
-              <div class="iphone-frame__screen">
-                <img src="assets/feature-library-screen-v4.png" alt="COMPOSIO real product history screen" loading="lazy" />
+          <div class="history-visual reveal">
+            <div class="history-visual__glow" aria-hidden="true"></div>
+            <button
+              type="button"
+              class="history-shot-btn"
+              data-lightbox-src="assets/03-composio-history.png"
+              data-lightbox-alt="COMPOSIO History screen showing previously scanned products, manufacturers, scan dates, quality scores, and ingredient flags"
+              data-lightbox-caption="History &amp; Saved Analyses — previously scanned products, manufacturers, dates, quality scores &amp; flags"
+              aria-label="Open full-size preview of History screen"
+            >
+              <div class="iphone-frame history-phone">
+                <div class="iphone-frame__screen iphone-frame__screen--full">
+                  <img src="assets/03-composio-history.png" alt="COMPOSIO History screen showing previously scanned products, manufacturers, scan dates, quality scores, and ingredient flags" loading="lazy" />
+                </div>
               </div>
-            </div>
+            </button>
           </div>
 
           <div class="glass-card reveal reveal--delay-1">
@@ -923,6 +1048,82 @@
                 </div>
               </div>
             </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7B: PRODUCT & INGREDIENT STATISTICS -->
+    <section class="section" id="product-statistics">
+      <div class="container">
+        <div class="product-stats-layout">
+          <div class="reveal">
+            <span class="eyebrow">Product &amp; Ingredient Statistics</span>
+            <h2 class="section-title">See the <span class="gradient-text">Bigger Picture</span></h2>
+            <p class="section-lead">
+              Track your product scans, monitor ingredient safety and discover how the quality of the products you choose changes over time.
+            </p>
+
+            <ul class="product-stats-highlights">
+              <li class="product-stats-item">
+                <span class="product-stats-item__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg></span>
+                <div>
+                  <strong>Scan Activity</strong>
+                  <p>See how many products you've analyzed and track your scanning habits.</p>
+                </div>
+              </li>
+              <li class="product-stats-item">
+                <span class="product-stats-item__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="22 7 13.5 15.5 8.5 10.5 2 17"/><polyline points="16 7 22 7 22 13"/></svg></span>
+                <div>
+                  <strong>Quality Trends</strong>
+                  <p>Follow product quality scores and monitor changes over time.</p>
+                </div>
+              </li>
+              <li class="product-stats-item">
+                <span class="product-stats-item__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg></span>
+                <div>
+                  <strong>Ingredient Safety</strong>
+                  <p>Understand how many ingredients are flagged and how many are considered safe.</p>
+                </div>
+              </li>
+              <li class="product-stats-item">
+                <span class="product-stats-item__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg></span>
+                <div>
+                  <strong>Score Distribution</strong>
+                  <p>Explore the distribution of products across quality categories.</p>
+                </div>
+              </li>
+              <li class="product-stats-item">
+                <span class="product-stats-item__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg></span>
+                <div>
+                  <strong>Monthly Activity</strong>
+                  <p>See your scanning activity throughout the month and identify your habits.</p>
+                </div>
+              </li>
+            </ul>
+
+            <p class="disclaimer-note">
+              Works alongside <a href="#statistics" style="color:var(--accent-bright);text-decoration:underline;">Nutrition Statistics</a>: product analytics tracks scans, ingredient safety and quality scores, while nutrition analytics tracks calories, macros, weight progress and protein sources.
+            </p>
+          </div>
+
+          <div class="product-stats-visual reveal reveal--delay-1">
+            <div class="diet-showcase__glow" aria-hidden="true"></div>
+            <button
+              class="product-stats-shot-btn"
+              type="button"
+              data-lightbox-src="assets/product-statistics-screen.png"
+              data-lightbox-alt="COMPOSIO Product and Ingredient Statistics screen showing total scans, average quality score, flagged and safe ingredients, quality trend chart, score distribution and monthly activity"
+              data-lightbox-caption="Product &amp; Ingredient Statistics — scans, quality trends, score distribution and monthly activity"
+              aria-label="Open full-size preview of Product and Ingredient Statistics screen"
+            >
+              <div class="iphone-frame product-stats-phone">
+                <div class="iphone-frame__screen iphone-frame__screen--full">
+                  <img src="assets/product-statistics-screen.png" alt="COMPOSIO Product and Ingredient Statistics screen showing total scans, average quality score, flagged and safe ingredients, quality trend chart, score distribution and monthly activity" loading="lazy" />
+                </div>
+              </div>
+              <span class="meal-detail-zoom">Tap to enlarge</span>
+            </button>
           </div>
         </div>
       </div>
@@ -1065,6 +1266,17 @@
       </div>
     </div>
   </footer>
+
+  <!-- LIGHTBOX MODAL FOR SCREENSHOT PREVIEWS -->
+  <div class="lightbox" id="imageLightbox" role="dialog" aria-modal="true" aria-hidden="true" aria-label="Screenshot preview">
+    <div class="lightbox__dialog">
+      <button class="lightbox__close" id="lightboxClose" type="button" aria-label="Close preview">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/></svg>
+      </button>
+      <img class="lightbox__img" id="lightboxImg" src="" alt="" />
+      <p class="lightbox__caption" id="lightboxCaption"></p>
+    </div>
+  </div>
 
   <script src="js/main.js"></script>
 </body>
