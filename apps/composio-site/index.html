@@ -3,599 +3,1069 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Composio — Smart Ingredient Scanner</title>
-  <meta name="description" content="Composio scans any product label in seconds. Spot harmful additives, sugar and salt — color-coded results, on-device privacy, 500+ substances database.">
-  <link rel="icon" type="image/png" href="icon.png">
-  <link rel="apple-touch-icon" href="icon.png">
+  <title>COMPOSIO — Smart Food, Nutrition &amp; Ingredient Scanner</title>
+  <meta name="description" content="Scan food labels, understand ingredients, analyze calories and nutrition, track your daily diet, and monitor your weight goals with COMPOSIO." />
+
+  <!-- Open Graph & Social -->
+  <meta property="og:type" content="website" />
+  <meta property="og:title" content="COMPOSIO — Smart Food, Nutrition &amp; Ingredient Scanner" />
+  <meta property="og:description" content="Scan food labels, analyze ingredients, track daily calories and macros, and reach your personal nutrition goals on iPhone." />
+  <meta property="og:image" content="icon.png" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="COMPOSIO — Smart Food, Nutrition &amp; Ingredient Scanner" />
+  <meta name="twitter:description" content="Smart label scanner and personal nutrition tracker for iPhone." />
+  <meta name="twitter:image" content="icon.png" />
+
+  <link rel="icon" type="image/png" href="icon.png" />
+  <link rel="apple-touch-icon" href="icon.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <div class="bg-grid" aria-hidden="true"></div>
 
-  <!-- NAV -->
-  <nav class="nav" id="nav">
-    <a href="../../apps.html" class="nav-back">
-      <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M19 12H5M12 5l-7 7 7 7"/></svg>
-      Our Apps
-    </a>
-    <a href="privacy.html" class="nav-btn">Privacy</a>
-  </nav>
-
-  <!-- HERO -->
-  <section class="hero">
-    <div class="hero__glow hero__glow--center"></div>
-    <div class="hero__glow hero__glow--left"></div>
-    <div class="hero__glow hero__glow--right"></div>
-
-    <div class="hero__icon-wrap reveal">
-      <img src="icon.png" alt="Composio app icon" />
-    </div>
-
-    <div class="hero__badge">iOS App · Health & Nutrition</div>
-    <h1 class="hero__title reveal">
-      Know what's<br /><span class="gradient-text">really inside</span>
-    </h1>
-    <p class="hero__subtitle reveal">
-      Composio turns your camera into a personal lab assistant. Point it at any food, cosmetic or household label and instantly understand every line — from harmless flavourings to substances flagged by EFSA, FDA and IARC.
-    </p>
-    <div class="hero__actions reveal">
-      <a href="https://apps.apple.com/us/app/6766602201" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-        Download for iPhone
-      </a>
-      <a href="#features" class="btn btn--ghost">See Features ↓</a>
-    </div>
-
-    <!-- Hero screenshots row (placeholders until screens are added) -->
-    <div class="hero__screens reveal reveal--delay">
-      <div class="hero__screen-wrap">
-        <img src="assets/hero-library.png" alt="Composio library screen preview" loading="lazy" />
-      </div>
-      <div class="hero__screen-wrap hero__screen-wrap--center">
-        <img src="assets/hero-analysis.png" alt="Composio analysis screen preview" loading="lazy" />
-      </div>
-      <div class="hero__screen-wrap">
-        <img src="assets/hero-statistics.png" alt="Composio statistics screen preview" loading="lazy" />
-      </div>
-    </div>
-  </section>
-
-  <!-- FEATURES -->
-  <section class="features" id="features">
-    <div class="features__intro reveal">
-      <p class="section-label">What Composio Can Do</p>
-      <h2 class="section-title">A clearer label.<br /><span class="gradient-text">A wiser choice.</span></h2>
-    </div>
-
-    <!-- Feature 1: Two-step scan -->
-    <div class="feature feature--right">
-      <div class="feature__text reveal">
-        <p class="feature__num">01</p>
-        <h3 class="feature__title">Two-step Smart Scan</h3>
-        <p class="feature__desc">Shoot the front of the package — the app reads the product name, weight and expiration. Then flip it over and capture the back — Composio recognizes the ingredient list and combines both into one complete analysis.</p>
-        <ul class="feature__list">
-          <li>Front side: name · weight · production date</li>
-          <li>Back side: full ingredient and nutrition list</li>
-          <li>One-tap retake if a frame is blurry</li>
-        </ul>
-      </div>
-      <div class="feature__shot reveal reveal--delay">
-        <div class="feature__shot-wrap feature__shot-wrap--wide">
-          <img src="assets/feature-two-step-scan-v2.png" alt="Composio two-step smart scan illustration" loading="lazy" />
-        </div>
-      </div>
-    </div>
-
-    <!-- Feature 2: Color-coded results -->
-    <div class="feature feature--left">
-      <div class="feature__shot reveal">
-        <div class="feature__shot-wrap">
-          <img src="assets/feature-detail-screen.png" alt="Composio ingredient detail screen" loading="lazy" />
-        </div>
-      </div>
-      <div class="feature__text reveal reveal--delay">
-        <p class="feature__num">02</p>
-        <h3 class="feature__title">Color-coded Results</h3>
-        <p class="feature__desc">Every detected ingredient is sorted into three clear categories — green for safe, yellow for use with care, red for risky. A quick glance is all it takes to understand what you're really putting into your basket.</p>
-        <ul class="feature__list">
-          <li>Instant visual rating per ingredient</li>
-          <li>Filter chips: Safe · Caution · Avoid</li>
-          <li>Tap any item for a plain-language explanation</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Feature 3: 500+ substance database -->
-    <div class="feature feature--right">
-      <div class="feature__text reveal">
-        <p class="feature__num">03</p>
-        <h3 class="feature__title">500+ Substance Database</h3>
-        <p class="feature__desc">Built-in offline reference covers food additives, E-numbers, preservatives, sweeteners, common allergens, sugar and salt. Each entry is described in clear language — no chemistry degree required.</p>
-        <ul class="feature__list">
-          <li>Curated, regularly updated reference</li>
-          <li>Works completely offline</li>
-          <li>Plain-text descriptions for every additive</li>
-        </ul>
-      </div>
-      <div class="feature__shot reveal reveal--delay">
-        <div class="feature__shot-wrap feature__shot-wrap--wide">
-          <img src="assets/feature-database-v2.png" alt="Composio substance database illustration" loading="lazy" />
-        </div>
-      </div>
-    </div>
-
-    <!-- Feature 4: Library / History -->
-    <div class="feature feature--left">
-      <div class="feature__shot reveal">
-        <div class="feature__shot-wrap">
-          <img src="assets/feature-library-screen-v4.png" alt="Composio library with scanned products" loading="lazy" />
-        </div>
-      </div>
-      <div class="feature__text reveal reveal--delay">
-        <p class="feature__num">04</p>
-        <h3 class="feature__title">Your Personal Library</h3>
-        <p class="feature__desc">Every product you scan is saved as a card with its photo, name and overall rating. Browse your history, search by name, and reopen any item to revisit the full ingredient breakdown — no cloud account, ever.</p>
-        <ul class="feature__list">
-          <li>All scans saved as photo cards</li>
-          <li>Quick search and filtering</li>
-          <li>Stored on-device with CoreData</li>
-        </ul>
-      </div>
-    </div>
-
-    <!-- Feature 5: Stats and trends -->
-    <div class="feature feature--right">
-      <div class="feature__text reveal">
-        <p class="feature__num">05</p>
-        <h3 class="feature__title">Stats &amp; Trends</h3>
-        <p class="feature__desc">See your weekly and monthly picture: how many products you've scanned, how often you bumped into red-flagged additives, and which categories appear most often in your basket. Make better choices with real numbers, not guesses.</p>
-        <ul class="feature__list">
-          <li>Weekly and monthly summaries</li>
-          <li>Top categories breakdown</li>
-          <li>Risk distribution at a glance</li>
-        </ul>
-      </div>
-      <div class="feature__shot reveal reveal--delay">
-        <div class="feature__shot-wrap">
-          <img src="assets/feature-stats-dangerous.png" alt="Composio statistics dangerous category breakdown" loading="lazy" />
-        </div>
-      </div>
-    </div>
-
-    <!-- Feature 6: Privacy first -->
-    <div class="feature feature--left">
-      <div class="feature__shot reveal">
-        <div class="feature__shot-wrap feature__shot-wrap--wide">
-          <img src="assets/feature-privacy-v2.png" alt="Composio private on-device processing illustration" loading="lazy" />
-        </div>
-      </div>
-      <div class="feature__text reveal reveal--delay">
-        <p class="feature__num">06</p>
-        <h3 class="feature__title">Private by Design</h3>
-        <p class="feature__desc">Photos are processed entirely on-device using Apple's Vision framework. Nothing is uploaded, nothing leaves your iPhone. No account, no profile, no tracking — your shopping habits stay yours.</p>
-        <ul class="feature__list">
-          <li>100% on-device text recognition</li>
-          <li>No accounts, no cloud uploads</li>
-          <li>Anonymous, opt-out usage analytics</li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
-  <!-- COLOR LEGEND -->
-  <section class="legend">
-    <div class="legend__head reveal">
-      <p class="section-label">How Composio Rates Ingredients</p>
-      <h2 class="section-title">Three colors.<br /><span class="gradient-text">One quick decision.</span></h2>
-    </div>
-    <div class="legend__grid">
-      <div class="legend__card reveal">
-        <div class="legend__dot legend__dot--safe">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-        </div>
-        <h3 class="legend__title">Safe</h3>
-        <p class="legend__desc">Common, well-studied ingredients with no known concerns at typical food doses.</p>
-      </div>
-      <div class="legend__card reveal reveal--delay">
-        <div class="legend__dot legend__dot--warn">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M12 9v4"/><circle cx="12" cy="17" r="1"/><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/></svg>
-        </div>
-        <h3 class="legend__title">Use with Care</h3>
-        <p class="legend__desc">Acceptable but worth limiting — added sugars, sweeteners, dyes, and similar additives.</p>
-      </div>
-      <div class="legend__card reveal">
-        <div class="legend__dot legend__dot--danger">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg>
-        </div>
-        <h3 class="legend__title">Avoid</h3>
-        <p class="legend__desc">Substances linked to health concerns or banned in some regions — Composio flags them clearly.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- ABOUT -->
-  <section class="about">
-    <div class="about__card reveal">
-      <div class="about__glow"></div>
-      <div class="about__icon">✦</div>
-      <h2 class="about__title">A clearer label is a better choice.</h2>
-      <p class="about__text">Composio is built for people who care about what they eat — without spending an hour reading every package. Just point, scan and decide. The science stays in the background, the answer stays in front of you.</p>
-      <div class="about__stats">
-        <div class="about__stat">
-          <span class="about__stat-num">500+</span>
-          <span class="about__stat-label">Substances</span>
-        </div>
-        <div class="about__stat">
-          <span class="about__stat-num">3</span>
-          <span class="about__stat-label">Risk levels</span>
-        </div>
-        <div class="about__stat">
-          <span class="about__stat-num">0</span>
-          <span class="about__stat-label">Cloud uploads</span>
-        </div>
-      </div>
-      <a href="https://apps.apple.com/us/app/6766602201" class="btn btn--primary about__cta" target="_blank" rel="noopener noreferrer">
-        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-        Get Composio Free
-      </a>
-    </div>
-  </section>
-
-  <!-- FEATURE GRID -->
-  <section class="appdesc">
-    <div class="appdesc__head reveal">
-      <p class="section-label">Full Feature List</p>
-      <h2 class="section-title">Everything in one tap.<br /><span class="gradient-text">On your iPhone.</span></h2>
-      <p class="appdesc__lead">A focused toolkit for smart grocery shopping — scan, decide, track, repeat.</p>
-    </div>
-
-    <div class="appdesc__grid">
-      <div class="appdesc__card reveal">
-        <div class="appdesc__icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 9V5a2 2 0 0 1 2-2h4"/><path d="M21 9V5a2 2 0 0 0-2-2h-4"/><path d="M3 15v4a2 2 0 0 0 2 2h4"/><path d="M21 15v4a2 2 0 0 1-2 2h-4"/><circle cx="12" cy="12" r="3"/></svg>
-        </div>
-        <h3 class="appdesc__card-title">Two-step Scanning</h3>
-        <p class="appdesc__card-text">Capture the front and back of any package — Composio combines both into one analysis card.</p>
-      </div>
-      <div class="appdesc__card reveal reveal--delay">
-        <div class="appdesc__icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 12a9 9 0 1 0 18 0 9 9 0 0 0-18 0z"/><path d="M9 12l2 2 4-4"/></svg>
-        </div>
-        <h3 class="appdesc__card-title">Color-coded Verdict</h3>
-        <p class="appdesc__card-text">Green, yellow and red labels per ingredient — see the full picture in a single glance.</p>
-      </div>
-      <div class="appdesc__card reveal">
-        <div class="appdesc__icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/></svg>
-        </div>
-        <h3 class="appdesc__card-title">Plain-Text Explanations</h3>
-        <p class="appdesc__card-text">Every additive comes with a clear, non-technical description — no chemistry vocabulary required.</p>
-      </div>
-      <div class="appdesc__card reveal reveal--delay">
-        <div class="appdesc__icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
-        </div>
-        <h3 class="appdesc__card-title">Personal Library</h3>
-        <p class="appdesc__card-text">All scanned products stay on your device, neatly organized as photo cards with quick search.</p>
-      </div>
-      <div class="appdesc__card reveal">
-        <div class="appdesc__icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-        </div>
-        <h3 class="appdesc__card-title">Insightful Stats</h3>
-        <p class="appdesc__card-text">Weekly and monthly summaries show your habits, risk distribution and top product categories.</p>
-      </div>
-      <div class="appdesc__card reveal reveal--delay">
-        <div class="appdesc__icon">
-          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-        </div>
-        <h3 class="appdesc__card-title">100% Private</h3>
-        <p class="appdesc__card-text">All scans, photos and history live on your device. No accounts, no cloud uploads, no tracking.</p>
-      </div>
-    </div>
-
-    <div class="appdesc__premium reveal">
-      <div class="appdesc__premium-badge">Composio Plus</div>
-      <h3 class="appdesc__premium-title">Unlock the full Composio experience</h3>
-      <div class="appdesc__premium-grid">
-        <div class="appdesc__feat">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-          Unlimited daily scans
-        </div>
-        <div class="appdesc__feat">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-          Extended cosmetics database
-        </div>
-        <div class="appdesc__feat">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-          Household chemistry coverage
-        </div>
-        <div class="appdesc__feat">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-          Sports nutrition database
-        </div>
-        <div class="appdesc__feat">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-          Full statistics dashboard
-        </div>
-        <div class="appdesc__feat">
-          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
-          Maker insights & scoring
-        </div>
-      </div>
-      <p class="appdesc__free">Free plan includes a daily scan allowance and the standard substance database.</p>
-    </div>
-  </section>
-
-  <!-- APP STORE DESCRIPTION -->
-  <section class="storedesc">
-    <div class="storedesc__inner reveal">
-      <p class="section-label">App Store Description</p>
-      <h2 class="section-title">See what's <span class="gradient-text">really inside</span><br />the products you bring home.</h2>
-      <p class="storedesc__lead">Composio turns your camera into a personal lab assistant. Point it at any food, cosmetic or household label and instantly understand what every line means — from harmless flavourings to substances flagged by EFSA, FDA and IARC.</p>
-
-      <!-- WHAT COMPOSIO DOES -->
-      <h3 class="appdesc__premium-title" style="text-align:left;margin:8px 0 20px;">What Composio Does</h3>
-      <div class="storedesc__blocks">
-
-        <div class="storedesc__block reveal">
-          <div class="storedesc__block-header">
-            <div class="storedesc__block-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="13" r="4"/><path d="M5 7h2l2-3h6l2 3h2a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V9a2 2 0 0 1 2-2z"/></svg>
-            </div>
-            <h3 class="storedesc__block-title">Reads Labels in Seconds</h3>
-          </div>
-          <ul class="storedesc__list">
-            <li>On‑device text recognition, no internet required</li>
-            <li>Decodes E‑numbers, additives, parabens, sulfates, phthalates</li>
-            <li>Detects hidden sugars, salt, trans fats and more</li>
-          </ul>
-        </div>
-
-        <div class="storedesc__block reveal reveal--delay">
-          <div class="storedesc__block-header">
-            <div class="storedesc__block-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><path d="M9 12l2 2 4-4"/></svg>
-            </div>
-            <h3 class="storedesc__block-title">Clear Safety Score</h3>
-          </div>
-          <ul class="storedesc__list">
-            <li>Every product gets a single, easy‑to‑read score</li>
-            <li>Each red flag is explained in plain language</li>
-            <li>No vague warnings, no fear‑mongering</li>
-          </ul>
-        </div>
-
-        <div class="storedesc__block reveal">
-          <div class="storedesc__block-header">
-            <div class="storedesc__block-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M3 9h18"/><path d="M9 21V9"/></svg>
-            </div>
-            <h3 class="storedesc__block-title">Personal Library</h3>
-          </div>
-          <ul class="storedesc__list">
-            <li>Every scan saved on your device as a card</li>
-            <li>Search and revisit anything you've checked</li>
-            <li>Build a private record of your shopping habits</li>
-          </ul>
-        </div>
-
-        <div class="storedesc__block reveal reveal--delay">
-          <div class="storedesc__block-header">
-            <div class="storedesc__block-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
-            </div>
-            <h3 class="storedesc__block-title">Habit Tracking</h3>
-          </div>
-          <ul class="storedesc__list">
-            <li>Trends across weeks and months</li>
-            <li>Category breakdowns to spot patterns</li>
-            <li>Maker scoring — see which brands you trust most</li>
-          </ul>
-        </div>
-
-      </div>
-
-      <!-- WHERE IT HELPS -->
-      <h3 class="appdesc__premium-title" style="text-align:left;margin:36px 0 12px;">Where It Helps</h3>
-      <p class="storedesc__lead" style="margin:0 0 24px;font-size:15px;">Composio works far beyond the grocery aisle.</p>
-      <div class="usecases">
-        <div class="usecase reveal">
-          <div class="usecase__icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M3 7l1 13a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2l1-13"/><path d="M5 7V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v2"/><line x1="3" y1="7" x2="21" y2="7"/></svg>
-          </div>
-          <h4 class="usecase__title">Groceries</h4>
-          <p class="usecase__text">Spot trans fats, artificial colours and controversial preservatives.</p>
-        </div>
-        <div class="usecase reveal">
-          <div class="usecase__icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M9 2v6l-3 7v5a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-5l-3-7V2z"/><line x1="9" y1="2" x2="15" y2="2"/></svg>
-          </div>
-          <h4 class="usecase__title">Cosmetics</h4>
-          <p class="usecase__text">Find parabens, formaldehyde donors and common allergens.</p>
-        </div>
-        <div class="usecase reveal reveal--delay">
-          <div class="usecase__icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M14 2H10v6L4 18a2 2 0 0 0 2 3h12a2 2 0 0 0 2-3l-6-10z"/><path d="M10 8h4"/></svg>
-          </div>
-          <h4 class="usecase__title">Household</h4>
-          <p class="usecase__text">Flag harsh surfactants, bleach mixes and toxic solvents.</p>
-        </div>
-        <div class="usecase reveal reveal--delay">
-          <div class="usecase__icon">
-            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M6 4h4v16H6z"/><path d="M14 4h4v16h-4z"/><path d="M2 8h4"/><path d="M18 8h4"/><path d="M2 16h4"/><path d="M18 16h4"/></svg>
-          </div>
-          <h4 class="usecase__title">Sports Nutrition</h4>
-          <p class="usecase__text">Separate trusted aminos and creatines from banned stimulants.</p>
-        </div>
-      </div>
-
-      <!-- HOW IT WORKS -->
-      <h3 class="appdesc__premium-title" style="text-align:left;margin:36px 0 12px;">How It Works</h3>
-      <p class="storedesc__lead" style="margin:0 0 24px;font-size:15px;">Three simple taps — that's the whole flow.</p>
-      <div class="howto">
-        <div class="howto__step reveal">
-          <span class="howto__num">01</span>
-          <h4 class="howto__title">Capture the Front</h4>
-          <p class="howto__text">Tap Scan and frame the front of the product — Composio reads name, weight and date.</p>
-        </div>
-        <div class="howto__step reveal reveal--delay">
-          <span class="howto__num">02</span>
-          <h4 class="howto__title">Capture the Back</h4>
-          <p class="howto__text">Flip the product over and capture the ingredients list. Both frames are combined into one card.</p>
-        </div>
-        <div class="howto__step reveal">
-          <span class="howto__num">03</span>
-          <h4 class="howto__title">Read the Verdict</h4>
-          <p class="howto__text">Green for safe, amber for suspicious, red for things you may want to avoid — with explanations for every flag.</p>
-        </div>
-      </div>
-
-      <!-- WHY COMPOSIO -->
-      <h3 class="appdesc__premium-title" style="text-align:left;margin:36px 0 20px;">Why Composio</h3>
-      <div class="storedesc__blocks">
-        <div class="storedesc__block reveal">
-          <div class="storedesc__block-header">
-            <div class="storedesc__block-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M12 2l2.4 7.4H22l-6.2 4.5 2.4 7.4L12 17l-6.2 4.3 2.4-7.4L2 9.27l6.91-1.01L12 2z"/></svg>
-            </div>
-            <h3 class="storedesc__block-title">Curated Database</h3>
-          </div>
-          <ul class="storedesc__list">
-            <li>Backed by international food and cosmetics safety guidelines</li>
-            <li>Cross‑references EFSA, FDA and IARC classifications</li>
-            <li>Updated regularly with new substances and findings</li>
-          </ul>
-        </div>
-        <div class="storedesc__block reveal reveal--delay">
-          <div class="storedesc__block-header">
-            <div class="storedesc__block-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12" y2="16"/></svg>
-            </div>
-            <h3 class="storedesc__block-title">Honest Explanations</h3>
-          </div>
-          <ul class="storedesc__list">
-            <li>Detailed reason for every flagged ingredient</li>
-            <li>No vague warnings — context for every red mark</li>
-            <li>Sources noted where applicable</li>
-          </ul>
-        </div>
-        <div class="storedesc__block reveal">
-          <div class="storedesc__block-header">
-            <div class="storedesc__block-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.36.86 1 1.5 1.51 1H21a2 2 0 0 1 0 4h-.09a1.65 1.65 0 0 0-1.51 1z"/></svg>
-            </div>
-            <h3 class="storedesc__block-title">Distraction‑free Design</h3>
-          </div>
-          <ul class="storedesc__list">
-            <li>Built for quick decisions in the store aisle</li>
-            <li>Large, readable type and bold colour cues</li>
-            <li>Zero clutter — answer first, details on demand</li>
-          </ul>
-        </div>
-        <div class="storedesc__block reveal reveal--delay">
-          <div class="storedesc__block-header">
-            <div class="storedesc__block-icon">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14"/><path d="M12 5l7 7-7 7"/></svg>
-            </div>
-            <h3 class="storedesc__block-title">Fully Offline</h3>
-          </div>
-          <ul class="storedesc__list">
-            <li>No account creation, no waiting</li>
-            <li>Works in shops with poor signal</li>
-            <li>No data ever leaves your iPhone</li>
-          </ul>
-        </div>
-      </div>
-
-      <!-- PRIVACY FIRST -->
-      <div class="about__card reveal" style="margin-top:36px;">
-        <div class="about__glow"></div>
-        <div class="about__icon">
-          <svg width="32" height="32" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" style="display:inline-block;color:var(--accent-2);"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
-        </div>
-        <h2 class="about__title">Privacy First</h2>
-        <p class="about__text">All processing happens locally on your iPhone. No uploads, no cloud servers, no tracking. Your library, your scans and your habits stay on your device — period.</p>
-      </div>
-
-      <!-- DESIGNED FOR EVERYONE -->
-      <div style="text-align:center;margin-top:56px;">
-        <h3 class="appdesc__premium-title" style="margin-bottom:12px;">Designed for everyone who reads labels</h3>
-        <p class="storedesc__lead" style="margin:0 auto 0;max-width:640px;text-align:center;font-size:15.5px;">Parents checking baby food. Athletes verifying their supplements. People with allergies and sensitivities. Anyone who simply wants honest, no‑drama information about the products in their daily life.</p>
-        <div class="audience">
-          <span class="audience__pill">Parents</span>
-          <span class="audience__pill">Athletes</span>
-          <span class="audience__pill">Allergy‑aware shoppers</span>
-          <span class="audience__pill">Conscious consumers</span>
-          <span class="audience__pill">Curious minds</span>
-        </div>
-      </div>
-
-      <div class="storedesc__tagline reveal" style="margin-top:56px;">
-        <p>Take Composio with you — supermarket, pharmacy, cosmetics aisle.<br /><strong>Confident choices in seconds.</strong></p>
-        <p class="storedesc__cta-sub">Open Composio and scan your first product today.</p>
-        <a href="https://apps.apple.com/us/app/6766602201" class="btn btn--primary" style="margin-top:24px;" target="_blank" rel="noopener noreferrer">
-          <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
-          Download Composio Free
+  <!-- NAVIGATION -->
+  <nav class="nav" id="nav" aria-label="Primary navigation">
+    <div class="nav__inner">
+      <div class="nav__left">
+        <a href="../../apps.html" class="nav-back">
+          <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M19 12H5"/><path d="M12 19l-7-7 7-7"/></svg>
+          Our Apps
+        </a>
+        <a href="#top" class="nav__brand">
+          <img src="icon.png" alt="COMPOSIO icon" />
+          <span>COMPOSIO</span>
         </a>
       </div>
-    </div>
-  </section>
 
-  <!-- SUPPORT -->
-  <section class="support" id="support">
-    <div class="support__inner reveal">
-      <p class="section-label">We're Here for You</p>
-      <h2 class="section-title">Contact Support</h2>
-      <p class="support__sub">Have a question, suggestion, or found a bug? Send us a message and we'll get back to you as soon as possible.</p>
-      <form class="support__form" id="supportForm">
-        <div class="form__group">
-          <label class="form__label" for="userEmail">Your Email</label>
-          <input class="form__input" type="email" id="userEmail" placeholder="you@example.com" required />
-        </div>
-        <div class="form__group">
-          <label class="form__label" for="userMessage">Message</label>
-          <textarea class="form__input form__textarea" id="userMessage" placeholder="Describe your issue or question..." required rows="5"></textarea>
-        </div>
-        <button class="btn btn--primary form__submit" type="submit">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
-          Send Message
+      <div class="nav__links">
+        <a href="#scanner" class="nav__link">Label Scanner</a>
+        <a href="#nutrition" class="nav__link">Nutrition</a>
+        <a href="#statistics" class="nav__link">Statistics</a>
+        <a href="#ingredients" class="nav__link">Ingredients</a>
+        <a href="#history" class="nav__link">History</a>
+        <a href="#plus" class="nav__link">Plus</a>
+      </div>
+
+      <div class="nav__actions">
+        <a href="privacy.html" class="nav-btn">Privacy</a>
+        <a href="https://apps.apple.com/us/app/6766602201" class="btn btn--primary btn--sm" target="_blank" rel="noopener noreferrer">Download</a>
+        <button class="nav__burger" id="navBurger" type="button" aria-label="Toggle menu" aria-expanded="false">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><line x1="4" y1="7" x2="20" y2="7"/><line x1="4" y1="12" x2="20" y2="12"/><line x1="4" y1="17" x2="20" y2="17"/></svg>
         </button>
-        <div class="form__success" id="formSuccess">
-          <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><polyline points="20 6 9 17 4 12"/></svg>
-          Message sent! We'll reply to your inbox shortly.
-        </div>
-      </form>
+      </div>
     </div>
-  </section>
+  </nav>
+
+  <!-- MOBILE DRAWER -->
+  <div class="nav__drawer" id="navDrawer">
+    <a href="#scanner">Smart Label Scanner</a>
+    <a href="#nutrition">Nutrition &amp; Personal Diet</a>
+    <a href="#statistics">Nutrition Statistics</a>
+    <a href="#ingredients">Ingredient Safety</a>
+    <a href="#history">Saved History</a>
+    <a href="#plus">COMPOSIO Plus</a>
+    <a href="privacy.html">Privacy Policy</a>
+    <a href="#support">Support</a>
+  </div>
+
+  <main id="top">
+    <!-- SECTION 1: HERO -->
+    <section class="hero">
+      <div class="hero__orb hero__orb--1" aria-hidden="true"></div>
+      <div class="hero__orb hero__orb--2" aria-hidden="true"></div>
+
+      <div class="container">
+        <div class="hero__grid">
+          <div class="hero__content">
+            <div class="hero__brand-row">
+              <div class="hero__icon">
+                <img src="icon.png" alt="COMPOSIO app icon" />
+              </div>
+              <div class="hero__brand-meta">
+                <span class="hero__wordmark">COMPOSIO</span>
+                <span class="hero__pill">iOS App · Food, Nutrition &amp; Ingredient Intelligence</span>
+              </div>
+            </div>
+
+            <h1 class="hero__title">
+              Know What You Eat.<br />
+              <span class="gradient-text">Understand What You Use.</span>
+            </h1>
+
+            <p class="hero__subtitle">
+              Scan food labels, analyze ingredients, understand nutritional value, track your daily calories, and make smarter choices about the products you eat and use — all in one unified iPhone app.
+            </p>
+
+            <div class="hero__highlights">
+              <span class="hero__chip"><span class="hero__chip-dot"></span>Label &amp; Ingredient Scanner</span>
+              <span class="hero__chip"><span class="hero__chip-dot"></span>Calories &amp; Macros</span>
+              <span class="hero__chip"><span class="hero__chip-dot"></span>Meal Scanner</span>
+              <span class="hero__chip"><span class="hero__chip-dot"></span>Weight Goals</span>
+              <span class="hero__chip"><span class="hero__chip-dot"></span>Cosmetics &amp; Household</span>
+            </div>
+
+            <div class="hero__actions">
+              <a href="https://apps.apple.com/us/app/6766602201" class="btn btn--apple" target="_blank" rel="noopener noreferrer">
+                <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+                <span class="btn--apple-text">
+                  <span class="btn--apple-small">Download on the</span>
+                  <span class="btn--apple-big">App Store</span>
+                </span>
+              </a>
+              <a href="#scanner" class="btn btn--ghost">Explore Ecosystem ↓</a>
+            </div>
+          </div>
+
+          <!-- 3 Realistic iPhone Mockups with Real English COMPOSIO Screenshots -->
+          <div class="hero__stage" aria-label="COMPOSIO app screenshots">
+            <div class="hero__stage-glow" aria-hidden="true"></div>
+
+            <div class="iphone-frame hero__phone hero__phone--left">
+              <div class="iphone-frame__screen">
+                <img src="assets/feature-library-screen-v4.png" alt="COMPOSIO saved product history screen" />
+              </div>
+            </div>
+
+            <div class="iphone-frame hero__phone hero__phone--center">
+              <div class="iphone-frame__screen">
+                <img src="assets/feature-detail-screen.png" alt="COMPOSIO product label analysis and nutrition screen" />
+              </div>
+            </div>
+
+            <div class="iphone-frame hero__phone hero__phone--right">
+              <div class="iphone-frame__screen iphone-frame__screen--bottom">
+                <img src="assets/hero-statistics.png" alt="COMPOSIO statistics and ingredient categories screen" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 2: 5 FEATURE OVERVIEW -->
+    <section class="overview-strip" aria-label="Core capabilities overview">
+      <div class="container">
+        <div class="overview-grid">
+          <article class="overview-card reveal">
+            <div class="overview-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 7V5a2 2 0 0 1 2-2h2"/><path d="M17 3h2a2 2 0 0 1 2 2v2"/><path d="M21 17v2a2 2 0 0 1-2 2h-2"/><path d="M7 21H5a2 2 0 0 1-2-2v-2"/><circle cx="12" cy="12" r="3"/></svg>
+            </div>
+            <h2 class="overview-card__title">Scan Anything</h2>
+            <p class="overview-card__desc">Food, meals, cosmetics, and household products.</p>
+          </article>
+
+          <article class="overview-card reveal reveal--delay-1">
+            <div class="overview-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2c1.5 3.5 5 5.5 5 10a5 5 0 0 1-10 0c0-2.5 1.5-4.5 2.5-6 0 1.5 1 2.5 2 2.5C11 6 11.5 4 12 2z"/></svg>
+            </div>
+            <h2 class="overview-card__title">Calories &amp; Nutrition</h2>
+            <p class="overview-card__desc">Calories, protein, fats, carbohydrates, and sugar.</p>
+          </article>
+
+          <article class="overview-card reveal reveal--delay-2">
+            <div class="overview-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 3v18h18"/><path d="M7 14l4-4 4 3 5-6"/></svg>
+            </div>
+            <h2 class="overview-card__title">Personal Diet</h2>
+            <p class="overview-card__desc">Daily goals, calorie tracking, and weight progress.</p>
+          </article>
+
+          <article class="overview-card reveal reveal--delay-2">
+            <div class="overview-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="M9 12l2 2 4-4"/></svg>
+            </div>
+            <h2 class="overview-card__title">Ingredient Safety</h2>
+            <p class="overview-card__desc">Understand harmful, beneficial, and neutral ingredients.</p>
+          </article>
+
+          <article class="overview-card reveal reveal--delay-3">
+            <div class="overview-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="20" x2="18" y2="10"/><line x1="12" y1="20" x2="12" y2="4"/><line x1="6" y1="20" x2="6" y2="14"/></svg>
+            </div>
+            <h2 class="overview-card__title">Detailed Statistics</h2>
+            <p class="overview-card__desc">Track your nutrition, ingredients, and progress over time.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 3: SMART LABEL SCANNER -->
+    <section class="section" id="scanner">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Pillar 01 · Smart Label Scanner</span>
+          <h2 class="section-title">Scan Labels. <span class="gradient-text">Know What You're Consuming.</span></h2>
+          <p class="section-lead">
+            Simply photograph a product label to understand its ingredients, nutritional value, and potential concerns. Look past front-of-pack marketing claims and see clear, structured facts in seconds.
+          </p>
+        </div>
+
+        <div class="scanner-layout">
+          <div class="scanner-visual reveal">
+            <div class="float-pill float-pill--top">
+              <span class="float-pill__dot float-pill__dot--green"></span>
+              <div>
+                <span class="float-pill__val">84 / 100</span>
+                <span class="float-pill__lbl">Product quality score</span>
+              </div>
+            </div>
+
+            <div class="iphone-frame scanner-visual__phone">
+              <div class="iphone-frame__screen">
+                <img src="assets/feature-detail-screen.png" alt="COMPOSIO real product detail analysis screen" loading="lazy" />
+              </div>
+            </div>
+
+            <div class="float-pill float-pill--bottom">
+              <span class="float-pill__dot float-pill__dot--blue"></span>
+              <div>
+                <span class="float-pill__val">Per 100 g &amp; Serving</span>
+                <span class="float-pill__lbl">Calories · Macros · Sugar · Salt</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Interactive Product Analysis Demo Card -->
+          <div class="glass-card reveal reveal--delay-1" data-tab-group>
+            <div class="analysis-card__top">
+              <div class="analysis-card__product">
+                <div class="analysis-card__thumb">
+                  <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="3" width="16" height="18" rx="3"/><line x1="8" y1="8" x2="16" y2="8"/><line x1="8" y1="12" x2="16" y2="12"/><line x1="8" y1="16" x2="12" y2="16"/></svg>
+                </div>
+                <div>
+                  <div class="analysis-card__name">Whole Grain Oat &amp; Honey Granola</div>
+                  <div class="analysis-card__meta">Fellholm Bakehouse Co. · 350 g · <span class="demo-badge">Interactive Demo</span></div>
+                </div>
+              </div>
+
+              <div class="score-ring" aria-label="Product quality score 84 out of 100">
+                <svg viewBox="0 0 64 64">
+                  <circle class="score-ring__bg" cx="32" cy="32" r="26"></circle>
+                  <circle class="score-ring__fill" cx="32" cy="32" r="26" stroke-dasharray="163.36" stroke-dashoffset="26.14"></circle>
+                </svg>
+                <div class="score-ring__text">
+                  <span class="score-ring__num">84</span>
+                  <span class="score-ring__max">/ 100</span>
+                </div>
+              </div>
+            </div>
+
+            <div class="tabs" role="tablist" aria-label="Product analysis views">
+              <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab-target="nutrition">Nutrition</button>
+              <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="ingredients">Ingredients</button>
+              <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="details">Product Details</button>
+            </div>
+
+            <!-- Tab 1: Nutrition -->
+            <div class="tab-panel active" data-tab-panel="nutrition">
+              <div class="nutrition-grid">
+                <div class="nutr-box">
+                  <span class="nutr-box__val">432 kcal</span>
+                  <span class="nutr-box__lbl">Energy / 100 g</span>
+                  <span class="nutr-box__sub">216 kcal / 50 g serving</span>
+                </div>
+                <div class="nutr-box">
+                  <span class="nutr-box__val">10.4 g</span>
+                  <span class="nutr-box__lbl">Protein</span>
+                  <span class="nutr-box__sub">5.2 g per serving</span>
+                </div>
+                <div class="nutr-box">
+                  <span class="nutr-box__val">14.2 g</span>
+                  <span class="nutr-box__lbl">Total Fats</span>
+                  <span class="nutr-box__sub">Saturated: 2.1 g</span>
+                </div>
+                <div class="nutr-box">
+                  <span class="nutr-box__val">61.8 g</span>
+                  <span class="nutr-box__lbl">Carbohydrates</span>
+                  <span class="nutr-box__sub">30.9 g per serving</span>
+                </div>
+                <div class="nutr-box">
+                  <span class="nutr-box__val">11.5 g</span>
+                  <span class="nutr-box__lbl">Sugars</span>
+                  <span class="nutr-box__sub">Moderate level</span>
+                </div>
+                <div class="nutr-box">
+                  <span class="nutr-box__val">8.6 g</span>
+                  <span class="nutr-box__lbl">Dietary Fiber</span>
+                  <span class="nutr-box__sub">High fiber source</span>
+                </div>
+                <div class="nutr-box">
+                  <span class="nutr-box__val">0.42 g</span>
+                  <span class="nutr-box__lbl">Salt</span>
+                  <span class="nutr-box__sub">Low sodium</span>
+                </div>
+                <div class="nutr-box">
+                  <span class="nutr-box__val">1,808 kJ</span>
+                  <span class="nutr-box__lbl">Energy (kJ)</span>
+                  <span class="nutr-box__sub">Per 100 g</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 2: Ingredients -->
+            <div class="tab-panel" data-tab-panel="ingredients">
+              <div class="ing-list">
+                <div class="ing-row">
+                  <div>
+                    <div class="ing-row__name">Ascorbic Acid (E300)</div>
+                    <div class="ing-row__desc">Antioxidant vitamin C — helps preserve freshness naturally.</div>
+                  </div>
+                  <span class="status-tag status-tag--safe">Beneficial</span>
+                </div>
+                <div class="ing-row">
+                  <div>
+                    <div class="ing-row__name">Glucose-Fructose Syrup</div>
+                    <div class="ing-row__desc">Added concentrated sweetener — best kept in moderation within daily sugar intake.</div>
+                  </div>
+                  <span class="status-tag status-tag--warn">Use With Caution</span>
+                </div>
+                <div class="ing-row">
+                  <div>
+                    <div class="ing-row__name">Sunflower Lecithin (E322)</div>
+                    <div class="ing-row__desc">Plant-derived emulsifier commonly used in baked goods and generally considered safe.</div>
+                  </div>
+                  <span class="status-tag status-tag--neutral">Neutral</span>
+                </div>
+                <div class="ing-row">
+                  <div>
+                    <div class="ing-row__name">Artificial Caramel Color (E150d)</div>
+                    <div class="ing-row__desc">Flagged additive where present — COMPOSIO explains potential concerns and usage context.</div>
+                  </div>
+                  <span class="status-tag status-tag--danger">Harmful</span>
+                </div>
+              </div>
+            </div>
+
+            <!-- Tab 3: Product Details -->
+            <div class="tab-panel" data-tab-panel="details">
+              <div class="details-table">
+                <div class="detail-kv"><div class="detail-kv__k">Product Name</div><div class="detail-kv__v">Whole Grain Oat &amp; Honey Granola</div></div>
+                <div class="detail-kv"><div class="detail-kv__k">Brand / Maker</div><div class="detail-kv__v">Fellholm Bakehouse Co.</div></div>
+                <div class="detail-kv"><div class="detail-kv__k">Country of Origin</div><div class="detail-kv__v">Estonia</div></div>
+                <div class="detail-kv"><div class="detail-kv__k">Weight / Volume</div><div class="detail-kv__v">350 g (7 servings)</div></div>
+                <div class="detail-kv"><div class="detail-kv__k">Expiration Date</div><div class="detail-kv__v">2027-01-18</div></div>
+                <div class="detail-kv"><div class="detail-kv__k">Category</div><div class="detail-kv__v">Food · Breakfast Cereals</div></div>
+              </div>
+              <div class="detail-extracted">
+                <strong>Extracted ingredients:</strong> Whole grain rolled oats (62%), wildflower honey, high-oleic sunflower oil, toasted hazelnuts, glucose-fructose syrup, sunflower lecithin (E322), sea salt, ascorbic acid (E300).
+              </div>
+            </div>
+
+            <p class="disclaimer-note">
+              Illustrative interactive preview. Ingredient classifications and product quality scores are informational tools based on available label data and do not constitute medical advice or a guarantee of safety.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 4: NUTRITION & PERSONAL DIET -->
+    <section class="section" id="nutrition">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Pillar 02 · Nutrition &amp; Personal Diet</span>
+          <h2 class="section-title">Your Nutrition. <span class="gradient-text">Your Goals. Your Progress.</span></h2>
+          <p class="section-lead">
+            Build healthier habits with a personal nutrition dashboard that helps you understand your daily intake, scan prepared meals, track calories and macros, and stay focused on your weight goals.
+          </p>
+        </div>
+
+        <!-- 7.1 Personal Nutrition Goals & 7.2 Daily Calorie Tracking -->
+        <div class="diet-top-grid">
+          <div class="glass-card reveal">
+            <div class="meal-header">
+              <h3 class="meal-title">Personal Nutrition Goals &amp; Daily Target</h3>
+              <span class="demo-badge">Interactive Goal Demo</span>
+            </div>
+            <p class="section-lead" style="font-size:14.5px;">
+              Configure your personal profile and select your goal. COMPOSIO calculates a tailored daily calorie target and macronutrient breakdown — switch goals below to see how targets adapt.
+            </p>
+
+            <div class="goal-switcher" role="group" aria-label="Select nutrition goal">
+              <button class="goal-btn" type="button" data-goal-key="lose">Lose Weight</button>
+              <button class="goal-btn active" type="button" data-goal-key="maintain">Maintain Weight</button>
+              <button class="goal-btn" type="button" data-goal-key="gain">Gain Weight</button>
+            </div>
+
+            <div class="calorie-dashboard">
+              <div class="calorie-ring">
+                <svg viewBox="0 0 160 160">
+                  <defs>
+                    <linearGradient id="calGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+                      <stop offset="0%" stop-color="#32A8FF" />
+                      <stop offset="100%" stop-color="#75DFFF" />
+                    </linearGradient>
+                  </defs>
+                  <circle class="calorie-ring__track" cx="80" cy="80" r="68"></circle>
+                  <circle class="calorie-ring__progress" id="calRingProgress" cx="80" cy="80" r="68"></circle>
+                </svg>
+                <div class="calorie-ring__center">
+                  <span class="calorie-ring__val" id="calRingMain">1,250</span>
+                  <span class="calorie-ring__sub" id="calRingSub">of 2,400 kcal</span>
+                </div>
+              </div>
+
+              <div>
+                <div class="calorie-kpis">
+                  <div class="mini-kpi">
+                    <div class="mini-kpi__lbl">Daily Target</div>
+                    <div class="mini-kpi__val" id="calTargetVal">2,400 kcal</div>
+                  </div>
+                  <div class="mini-kpi">
+                    <div class="mini-kpi__lbl">Consumed</div>
+                    <div class="mini-kpi__val" id="calConsumedVal">1,250 kcal</div>
+                  </div>
+                  <div class="mini-kpi">
+                    <div class="mini-kpi__lbl">Remaining</div>
+                    <div class="mini-kpi__val mini-kpi__val--accent" id="calRemainingVal">1,150 kcal</div>
+                  </div>
+                </div>
+                <p style="font-size:13px;color:var(--text-dim);">
+                  See how much energy you've consumed and how much remains for the day.
+                </p>
+              </div>
+            </div>
+
+            <div class="macro-bars">
+              <div class="macro-row">
+                <div class="macro-row__head"><span class="macro-row__name">Protein</span><span class="macro-row__nums" id="macroProteinNums">98 / 165 g</span></div>
+                <div class="bar-track"><div class="bar-fill bar-fill--protein" id="macroProteinBar" style="width:59%"></div></div>
+              </div>
+              <div class="macro-row">
+                <div class="macro-row__head"><span class="macro-row__name">Fat</span><span class="macro-row__nums" id="macroFatNums">42 / 78 g</span></div>
+                <div class="bar-track"><div class="bar-fill bar-fill--fat" id="macroFatBar" style="width:54%"></div></div>
+              </div>
+              <div class="macro-row">
+                <div class="macro-row__head"><span class="macro-row__name">Carbohydrates</span><span class="macro-row__nums" id="macroCarbsNums">118 / 260 g</span></div>
+                <div class="bar-track"><div class="bar-fill bar-fill--carbs" id="macroCarbsBar" style="width:45%"></div></div>
+              </div>
+            </div>
+
+            <div class="profile-pills">
+              <span class="profile-pill">Age &amp; Gender</span>
+              <span class="profile-pill">Height &amp; Weight</span>
+              <span class="profile-pill">Activity Level</span>
+              <span class="profile-pill">Metric / Imperial Units</span>
+            </div>
+          </div>
+
+          <!-- 7.3 Food Scanner — Interactive Meal Calculator -->
+          <div class="glass-card reveal reveal--delay-1" data-tab-group>
+            <div class="meal-header">
+              <div>
+                <span class="eyebrow" style="margin-bottom:8px;">Food Scanner · Know What's on Your Plate</span>
+                <h3 class="meal-title">Grilled Chicken &amp; Quinoa Bowl</h3>
+              </div>
+              <div class="weight-control" aria-label="Adjust serving weight">
+                <button class="weight-btn" id="mealWeightMinus" type="button" aria-label="Decrease serving weight">−</button>
+                <span class="weight-readout" id="mealWeightReadout">350 g</span>
+                <button class="weight-btn" id="mealWeightPlus" type="button" aria-label="Increase serving weight">+</button>
+              </div>
+            </div>
+
+            <div class="meal-summary-bar">
+              <div>
+                <div class="meal-summary-bar__kcal" id="mealKcalServing">472 kcal</div>
+                <div class="meal-summary-bar__sub"><span id="mealKcal100">135 kcal / 100 g</span> · <span id="mealEnergyKj">1,975 kJ</span></div>
+              </div>
+              <div style="text-align:right;">
+                <div style="font-size:11.5px;color:var(--text-dim);">Daily Remaining After Meal</div>
+                <div style="font-size:18px;font-weight:800;color:var(--accent-bright);" id="mealRemainingAfter">678 kcal</div>
+              </div>
+            </div>
+
+            <div class="nutrition-grid" style="margin-bottom:18px;">
+              <div class="nutr-box"><span class="nutr-box__val" id="mealProtein">42.5 g</span><span class="nutr-box__lbl">Protein</span></div>
+              <div class="nutr-box"><span class="nutr-box__val" id="mealFat">15.1 g</span><span class="nutr-box__lbl">Fats</span></div>
+              <div class="nutr-box"><span class="nutr-box__val" id="mealCarbs">29.7 g</span><span class="nutr-box__lbl">Carbs</span></div>
+              <div class="nutr-box"><span class="nutr-box__val" id="mealSugar">2.7 g</span><span class="nutr-box__lbl">Sugars</span></div>
+              <div class="nutr-box"><span class="nutr-box__val" id="mealFiber">7.4 g</span><span class="nutr-box__lbl">Fiber</span></div>
+              <div class="nutr-box"><span class="nutr-box__val" id="mealSalt">0.70 g</span><span class="nutr-box__lbl">Salt</span></div>
+            </div>
+
+            <div class="tabs" role="tablist" aria-label="Meal breakdown">
+              <button class="tab-btn active" type="button" role="tab" aria-selected="true" data-tab-target="meal-ing">Ingredients</button>
+              <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="meal-benefits">Benefits</button>
+              <button class="tab-btn" type="button" role="tab" aria-selected="false" data-tab-target="meal-notes">Keep in Mind</button>
+            </div>
+
+            <div class="tab-panel active" data-tab-panel="meal-ing">
+              <div class="meal-ing-toggle"><label><input type="checkbox" checked data-meal-ing="chicken" /> Grilled Chicken Breast</label><span style="font-size:12px;color:var(--text-dim);">High protein</span></div>
+              <div class="meal-ing-toggle"><label><input type="checkbox" checked data-meal-ing="quinoa" /> Cooked Quinoa</label><span style="font-size:12px;color:var(--text-dim);">Complex carbs</span></div>
+              <div class="meal-ing-toggle"><label><input type="checkbox" checked data-meal-ing="avocado" /> Sliced Avocado</label><span style="font-size:12px;color:var(--text-dim);">Unsaturated fats</span></div>
+              <div class="meal-ing-toggle"><label><input type="checkbox" checked data-meal-ing="tomato" /> Cherry Tomatoes &amp; Greens</label><span style="font-size:12px;color:var(--text-dim);">Fiber &amp; micronutrients</span></div>
+            </div>
+
+            <div class="tab-panel" data-tab-panel="meal-benefits">
+              <ul class="check-list" style="margin-top:0;">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Strong protein-to-calorie balance for satiety and recovery.</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Good dietary fiber from quinoa, avocado, and leafy greens.</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Low added sugar and balanced unsaturated fats.</li>
+              </ul>
+            </div>
+
+            <div class="tab-panel" data-tab-panel="meal-notes">
+              <ul class="check-list" style="margin-top:0;">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>Dressings or extra oil can noticeably increase total calories — adjust weight or ingredients as needed.</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>Nutritional values from meal photos are estimates you can refine before saving.</li>
+              </ul>
+            </div>
+
+            <p class="disclaimer-note">Illustrative browser calculator — not connected to a live AI service. Adjust weight or toggle ingredients to preview how COMPOSIO recalculates meal macros proportionally.</p>
+          </div>
+        </div>
+
+        <!-- 5-Step Food Scanner Flow -->
+        <div class="glass-card reveal" style="margin-bottom:24px;padding:24px;">
+          <div style="font-size:14px;font-weight:700;color:#FFFFFF;">How Meal Scanning Works in COMPOSIO</div>
+          <div class="flow-steps">
+            <div class="flow-step"><div class="flow-step__num">STEP 01</div><div class="flow-step__txt">Photograph a prepared meal directly from the app.</div></div>
+            <div class="flow-step"><div class="flow-step__num">STEP 02</div><div class="flow-step__txt">COMPOSIO identifies the food and estimates calories &amp; macros.</div></div>
+            <div class="flow-step"><div class="flow-step__num">STEP 03</div><div class="flow-step__txt">Review calories, protein, fats, carbs, sugars, fiber, and salt.</div></div>
+            <div class="flow-step"><div class="flow-step__num">STEP 04</div><div class="flow-step__txt">Adjust portion weight or edit detected ingredients.</div></div>
+            <div class="flow-step"><div class="flow-step__num">STEP 05</div><div class="flow-step__txt">Save to your daily food diary and update remaining calories.</div></div>
+          </div>
+        </div>
+
+        <!-- 7.4 Daily Food Diary & 7.5 Weight Tracking -->
+        <div class="diary-weight-grid">
+          <div class="glass-card reveal">
+            <div class="meal-header">
+              <h3 class="meal-title">Daily Food Diary</h3>
+              <span class="demo-badge">Tap any meal</span>
+            </div>
+            <p style="font-size:14px;color:var(--text-dim);">
+              Meals are organized by Breakfast, Lunch, Dinner, and Snacks — every saved entry updates your daily calorie and macro totals automatically.
+            </p>
+
+            <div class="diary-list">
+              <button class="diary-item active" type="button" data-diary-detail="Breakfast contributes 420 kcal (24 g protein · 12 g fat · 52 g carbs) — 17.5% of a 2,400 kcal target.">
+                <div>
+                  <div class="diary-item__slot">Breakfast · 08:20</div>
+                  <div class="diary-item__name">Greek Yogurt, Oats &amp; Berries</div>
+                  <div class="diary-item__meta">290 g serving</div>
+                </div>
+                <span class="diary-item__kcal">420 kcal</span>
+              </button>
+
+              <button class="diary-item" type="button" data-diary-detail="Lunch contributes 540 kcal (45 g protein · 17 g fat · 46 g carbs) — strong midday protein boost.">
+                <div>
+                  <div class="diary-item__slot">Lunch · 13:15</div>
+                  <div class="diary-item__name">Grilled Chicken &amp; Quinoa Bowl</div>
+                  <div class="diary-item__meta">350 g serving</div>
+                </div>
+                <span class="diary-item__kcal">540 kcal</span>
+              </button>
+
+              <button class="diary-item" type="button" data-diary-detail="Snack contributes 165 kcal (24 g protein · 2 g fat · 11 g carbs) — logged as a protein supplement.">
+                <div>
+                  <div class="diary-item__slot">Snack · 16:40</div>
+                  <div class="diary-item__name">Whey Protein Shake &amp; Banana</div>
+                  <div class="diary-item__meta">300 ml · Supplement</div>
+                </div>
+                <span class="diary-item__kcal">165 kcal</span>
+              </button>
+
+              <button class="diary-item" type="button" data-diary-detail="Dinner contributes 610 kcal (42 g protein · 24 g fat · 48 g carbs) — balanced evening meal.">
+                <div>
+                  <div class="diary-item__slot">Dinner · 19:30</div>
+                  <div class="diary-item__name">Baked Salmon, Rice &amp; Broccoli</div>
+                  <div class="diary-item__meta">380 g serving</div>
+                </div>
+                <span class="diary-item__kcal">610 kcal</span>
+              </button>
+            </div>
+
+            <div class="diary-detail-bar" id="diaryDetailText">
+              Breakfast contributes 420 kcal (24 g protein · 12 g fat · 52 g carbs) — 17.5% of a 2,400 kcal target.
+            </div>
+          </div>
+
+          <!-- 7.5 Weight Tracking & Goal Progress -->
+          <div class="glass-card reveal reveal--delay-1">
+            <div class="meal-header">
+              <div>
+                <span class="eyebrow" style="margin-bottom:8px;">Weight Tracking</span>
+                <h3 class="meal-title">Make Progress You Can See.</h3>
+              </div>
+              <div class="tabs" style="margin-bottom:0;">
+                <button class="tab-btn" type="button" data-weight-range="7d">7D</button>
+                <button class="tab-btn active" type="button" data-weight-range="30d">30D</button>
+                <button class="tab-btn" type="button" data-weight-range="90d">90D</button>
+                <button class="tab-btn" type="button" data-weight-range="all">All</button>
+              </div>
+            </div>
+
+            <div class="weight-stats">
+              <div class="mini-kpi">
+                <div class="mini-kpi__lbl">Starting Weight</div>
+                <div class="mini-kpi__val">92.0 kg</div>
+              </div>
+              <div class="mini-kpi">
+                <div class="mini-kpi__lbl">Current Weight</div>
+                <div class="mini-kpi__val mini-kpi__val--accent">86.0 kg</div>
+              </div>
+              <div class="mini-kpi">
+                <div class="mini-kpi__lbl">Target Weight</div>
+                <div class="mini-kpi__val">80.0 kg</div>
+              </div>
+            </div>
+
+            <div class="weight-progress-wrap">
+              <div class="weight-progress-head">
+                <span>Progress toward goal (−6.0 kg recorded)</span>
+                <strong style="color:var(--green);">50%</strong>
+              </div>
+              <div class="weight-progress-bar">
+                <div class="weight-progress-bar__fill" style="width:50%;"></div>
+              </div>
+            </div>
+
+            <div class="chart-box">
+              <div class="chart-tooltip" id="weightChartTip">Now: 86.0 kg</div>
+              <svg class="chart-svg" id="weightChartSvg" viewBox="0 0 420 150" aria-label="Illustrative weight history chart"></svg>
+            </div>
+            <p class="disclaimer-note">Illustrative sample data. Record your current weight anytime to track changes over time.</p>
+          </div>
+        </div>
+
+        <!-- 7.6 Nutrition Statistics & 7.7 Supplements & Protein Sources -->
+        <div class="glass-card reveal" id="statistics">
+          <div class="stats-header">
+            <div>
+              <span class="eyebrow">Nutrition Analytics Dashboard</span>
+              <h3 class="section-title" style="font-size:clamp(24px,3vw,34px);margin-bottom:6px;">See Trends Across Days, Weeks &amp; Months</h3>
+              <p style="font-size:14.5px;color:var(--text-dim);">Review average calories, consistency near your goal, macro balance, weight dynamics, and protein sources.</p>
+            </div>
+            <div class="tabs" style="margin-bottom:0;" role="group" aria-label="Statistics time range">
+              <button class="tab-btn active" type="button" data-stats-range="7d">7 Days</button>
+              <button class="tab-btn" type="button" data-stats-range="30d">30 Days</button>
+              <button class="tab-btn" type="button" data-stats-range="90d">90 Days</button>
+              <button class="tab-btn" type="button" data-stats-range="all">All Time</button>
+            </div>
+          </div>
+
+          <div class="stats-kpis">
+            <div class="stat-kpi">
+              <div class="stat-kpi__lbl">Avg Calories / Day</div>
+              <div class="stat-kpi__val" id="statAvgKcal">2,180</div>
+              <div class="stat-kpi__sub">Target: 2,400 kcal</div>
+            </div>
+            <div class="stat-kpi">
+              <div class="stat-kpi__lbl">Days Logged</div>
+              <div class="stat-kpi__val" id="statDaysLogged">7 / 7</div>
+              <div class="stat-kpi__sub">Consistent tracking</div>
+            </div>
+            <div class="stat-kpi">
+              <div class="stat-kpi__lbl">Days Near Goal</div>
+              <div class="stat-kpi__val" id="statNearGoal">6 days</div>
+              <div class="stat-kpi__sub">Within ±10% of target</div>
+            </div>
+            <div class="stat-kpi">
+              <div class="stat-kpi__lbl">Weight Change</div>
+              <div class="stat-kpi__val" id="statWeightDelta">-0.6 kg</div>
+              <div class="stat-kpi__sub">Selected period</div>
+            </div>
+          </div>
+
+          <div class="stats-charts-grid">
+            <div class="chart-box">
+              <div style="font-size:13.5px;font-weight:700;margin-bottom:8px;">Calorie Intake Over Time</div>
+              <div class="chart-tooltip" id="statsBarTip">Sun: 1,960 kcal</div>
+              <svg class="chart-svg" id="statsBarSvg" viewBox="0 0 440 160" aria-label="Illustrative calorie dynamics chart"></svg>
+            </div>
+
+            <div class="chart-box">
+              <div style="font-size:13.5px;font-weight:700;">Macronutrient Distribution</div>
+              <div class="donut-wrap">
+                <svg class="donut-svg" viewBox="0 0 120 120" aria-hidden="true">
+                  <circle cx="60" cy="60" r="44" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="14"></circle>
+                  <!-- Carbs 42% -->
+                  <circle cx="60" cy="60" r="44" fill="none" stroke="#34D399" stroke-width="14" stroke-dasharray="116 276.46" stroke-dashoffset="0"></circle>
+                  <!-- Protein 30% -->
+                  <circle cx="60" cy="60" r="44" fill="none" stroke="#32A8FF" stroke-width="14" stroke-dasharray="83 276.46" stroke-dashoffset="-116"></circle>
+                  <!-- Fat 28% -->
+                  <circle cx="60" cy="60" r="44" fill="none" stroke="#A78BFA" stroke-width="14" stroke-dasharray="77.46 276.46" stroke-dashoffset="-199"></circle>
+                </svg>
+                <div class="donut-legend">
+                  <div class="donut-legend__row">
+                    <span class="donut-legend__left"><span class="legend-swatch" style="background:#32A8FF;"></span>Protein</span>
+                    <strong id="macroDistProtein">30% · 158 g</strong>
+                  </div>
+                  <div class="donut-legend__row">
+                    <span class="donut-legend__left"><span class="legend-swatch" style="background:#A78BFA;"></span>Fat</span>
+                    <strong id="macroDistFat">28% · 68 g</strong>
+                  </div>
+                  <div class="donut-legend__row">
+                    <span class="donut-legend__left"><span class="legend-swatch" style="background:#34D399;"></span>Carbs</span>
+                    <strong id="macroDistCarbs">42% · 229 g</strong>
+                  </div>
+                </div>
+              </div>
+
+              <!-- 7.7 Supplements & Protein Sources -->
+              <div class="protein-split">
+                <div style="font-size:13px;font-weight:700;color:#FFFFFF;">Protein Sources: Food vs. Supplements</div>
+                <div class="protein-split__bar">
+                  <div class="protein-split__food" id="proteinFoodBar" style="width:78%;"></div>
+                  <div class="protein-split__supp" id="proteinSuppBar" style="width:22%;"></div>
+                </div>
+                <div class="protein-split__meta">
+                  <span id="proteinFoodMeta">Food: 123 g (78%)</span>
+                  <span id="proteinSuppMeta">Supplements: 35 g (22%)</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 5: COSMETICS & HOUSEHOLD PRODUCTS -->
+    <section class="section" id="more">
+      <div class="container">
+        <div class="beyond-grid">
+          <!-- Section 8: Cosmetics & Personal Care -->
+          <article class="glass-card beyond-card reveal">
+            <div>
+              <span class="eyebrow">Cosmetics &amp; Personal Care</span>
+              <h2 class="section-title" style="font-size:clamp(24px,3vw,34px);">Understand What Goes Into Your Personal Care Products.</h2>
+              <p class="section-lead" style="font-size:15px;">
+                Scan shampoos, conditioners, creams, lotions, cleansers, and everyday personal care items to decode ingredient lists with clear explanations and safety context.
+              </p>
+              <ul class="check-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Ingredient identification for parabens, sulfates, silicones, and fragrances</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Plain-language descriptions and potential concerns</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Product details such as brand, volume, and category where available</li>
+              </ul>
+              <p class="disclaimer-note">Informational ingredient guidance only — COMPOSIO does not diagnose skin conditions or guarantee suitability for individual skin types.</p>
+            </div>
+            <div class="beyond-card__media">
+              <img src="assets/feature-two-step-scan-v2.png" alt="COMPOSIO scanning front and back of a cosmetic product tube" loading="lazy" />
+            </div>
+          </article>
+
+          <!-- Section 9: Household Products & Other Goods -->
+          <article class="glass-card beyond-card reveal reveal--delay-1">
+            <div>
+              <span class="eyebrow">Household &amp; Everyday Goods</span>
+              <h2 class="section-title" style="font-size:clamp(24px,3vw,34px);">More Than Food.</h2>
+              <p class="section-lead" style="font-size:15px;">
+                Use the same scanner on cleaning products, laundry detergents, household chemicals, and everyday consumer goods so you can make more informed choices for your home.
+              </p>
+              <ul class="check-list">
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Spot harsh surfactants, solvents, and flagged chemical additives</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Understand ingredient risks and usage context in plain English</li>
+                <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>Keep food, cosmetics, and household scans organized in one history</li>
+              </ul>
+            </div>
+            <div class="beyond-card__media">
+              <img src="assets/feature-database-v2.png" alt="COMPOSIO structured ingredient database covering food, cosmetics and household products" loading="lazy" />
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 6: INGREDIENT KNOWLEDGE & TRANSPARENCY -->
+    <section class="section" id="ingredients">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">Ingredient Knowledge &amp; Transparency</span>
+          <h2 class="section-title">Four Clear Categories. <span class="gradient-text">Zero Chemistry Jargon.</span></h2>
+          <p class="section-lead">
+            Select any category below to preview how COMPOSIO explains additives, E-numbers, potential benefits, and things to watch out for.
+          </p>
+        </div>
+
+        <div class="knowledge-layout">
+          <div class="reveal">
+            <div class="category-grid">
+              <button class="cat-card cat-card--danger active" type="button" data-cat-key="harmful">
+                <div class="cat-card__head">
+                  <span class="cat-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="10"/><line x1="15" y1="9" x2="9" y2="15"/><line x1="9" y1="9" x2="15" y2="15"/></svg></span>
+                  <span class="cat-card__title">Harmful Additives</span>
+                </div>
+                <p class="cat-card__desc">Potential concerns and negative health effects clearly flagged with context.</p>
+              </button>
+
+              <button class="cat-card cat-card--warn" type="button" data-cat-key="caution">
+                <div class="cat-card__head">
+                  <span class="cat-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M10.29 3.86 1.82 18a2 2 0 0 0 1.71 3h16.94a2 2 0 0 0 1.71-3L13.71 3.86a2 2 0 0 0-3.42 0z"/><line x1="12" y1="9" x2="12" y2="13"/><line x1="12" y1="17" x2="12.01" y2="17"/></svg></span>
+                  <span class="cat-card__title">Use With Caution</span>
+                </div>
+                <p class="cat-card__desc">Ingredients that may require moderation or personal context.</p>
+              </button>
+
+              <button class="cat-card cat-card--safe" type="button" data-cat-key="beneficial">
+                <div class="cat-card__head">
+                  <span class="cat-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><path d="M11 20A7 7 0 0 1 9.8 6.1C15.5 5 17 4.48 19 2c1 2 2 4.18 2 8 0 5.5-4.78 10-10 10z"/><path d="M2 21c0-3 1.85-5.36 5.08-6C9.5 14.52 12 13 13 12"/></svg></span>
+                  <span class="cat-card__title">Beneficial Additives</span>
+                </div>
+                <p class="cat-card__desc">Ingredients with potentially beneficial properties such as antioxidants or vitamins.</p>
+              </button>
+
+              <button class="cat-card cat-card--neutral" type="button" data-cat-key="neutral">
+                <div class="cat-card__head">
+                  <span class="cat-card__icon"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2"><circle cx="12" cy="12" r="9"/><path d="M9 12l2 2 4-4"/></svg></span>
+                  <span class="cat-card__title">Neutral Additives</span>
+                </div>
+                <p class="cat-card__desc">Common everyday ingredients that are generally considered safe.</p>
+              </button>
+            </div>
+
+            <div class="ingredient-inspector" aria-live="polite">
+              <div class="ingredient-inspector__top">
+                <span class="ingredient-inspector__name" id="inspectorName">Sodium Nitrite (E250)</span>
+                <span class="status-tag status-tag--danger" id="inspectorBadge">Harmful Additive</span>
+              </div>
+              <p class="ingredient-inspector__body" id="inspectorDesc"></p>
+              <div class="ingredient-inspector__context" id="inspectorContext"></div>
+            </div>
+          </div>
+
+          <div class="reveal reveal--delay-1">
+            <div class="iphone-frame guide-phone">
+              <div class="iphone-frame__screen iphone-frame__screen--bottom">
+                <img src="assets/feature-guide.png" alt="COMPOSIO in-app label reading guide screen" loading="lazy" />
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 7: HISTORY & SAVED ANALYSES -->
+    <section class="section" id="history">
+      <div class="container">
+        <div class="section-header reveal">
+          <span class="eyebrow">History &amp; Saved Analyses</span>
+          <h2 class="section-title">Every Scan Saved. <span class="gradient-text">Ready Whenever You Shop.</span></h2>
+          <p class="section-lead">
+            Revisit previously scanned products with saved names, manufacturers, scan dates, quality scores, and ingredient flags — filtered by category in one tap.
+          </p>
+        </div>
+
+        <div class="history-layout">
+          <div class="reveal">
+            <div class="iphone-frame history-phone">
+              <div class="iphone-frame__screen">
+                <img src="assets/feature-library-screen-v4.png" alt="COMPOSIO real product history screen" loading="lazy" />
+              </div>
+            </div>
+          </div>
+
+          <div class="glass-card reveal reveal--delay-1">
+            <div class="tabs" role="group" aria-label="Filter saved product history by category">
+              <button class="tab-btn active" type="button" data-history-filter="all">All</button>
+              <button class="tab-btn" type="button" data-history-filter="food">Food</button>
+              <button class="tab-btn" type="button" data-history-filter="cosmetics">Cosmetics</button>
+              <button class="tab-btn" type="button" data-history-filter="household">Household</button>
+              <button class="tab-btn" type="button" data-history-filter="other">Other</button>
+            </div>
+
+            <div class="history-list">
+              <div class="history-card" data-history-cat="food">
+                <div>
+                  <div class="history-card__name">Fellholm Hobnaps Oat Crisp</div>
+                  <div class="history-card__meta">Fellholm Bakehouse Co. · Food · May 13</div>
+                </div>
+                <div class="history-card__right">
+                  <span class="status-tag status-tag--warn">2 flags</span>
+                  <span class="history-score">86</span>
+                </div>
+              </div>
+
+              <div class="history-card" data-history-cat="cosmetics">
+                <div>
+                  <div class="history-card__name">Alpine Labs Balance Daily Shampoo</div>
+                  <div class="history-card__meta">Alpine Labs AG · Cosmetics · May 10</div>
+                </div>
+                <div class="history-card__right">
+                  <span class="status-tag status-tag--safe">1 flag</span>
+                  <span class="history-score">93</span>
+                </div>
+              </div>
+
+              <div class="history-card" data-history-cat="food">
+                <div>
+                  <div class="history-card__name">Citrus Grove Zero Lime Sparkling</div>
+                  <div class="history-card__meta">Citrus Grove Beverages · Food · May 12</div>
+                </div>
+                <div class="history-card__right">
+                  <span class="status-tag status-tag--danger">6 flags</span>
+                  <span class="history-score history-score--danger">34</span>
+                </div>
+              </div>
+
+              <div class="history-card" data-history-cat="household">
+                <div>
+                  <div class="history-card__name">Nordic Fresh Sensitive Laundry Gel</div>
+                  <div class="history-card__meta">Nordic Clean Home · Household · May 09</div>
+                </div>
+                <div class="history-card__right">
+                  <span class="status-tag status-tag--warn">3 flags</span>
+                  <span class="history-score history-score--warn">71</span>
+                </div>
+              </div>
+
+              <div class="history-card" data-history-cat="other">
+                <div>
+                  <div class="history-card__name">PurePeak Whey Isolate Unflavored</div>
+                  <div class="history-card__meta">PurePeak Nutrition · Other · May 08</div>
+                </div>
+                <div class="history-card__right">
+                  <span class="status-tag status-tag--safe">0 flags</span>
+                  <span class="history-score">96</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 8: COMPOSIO PLUS -->
+    <section class="section section--compact" id="plus">
+      <div class="container">
+        <div class="plus-banner reveal">
+          <div class="plus-banner__grid">
+            <div>
+              <div class="plus-badge">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5 16L3 5l5.5 5L12 4l3.5 6L21 5l-2 11H5z"/></svg>
+                COMPOSIO Plus
+              </div>
+              <h2 class="plus-title">Unlock the Full Potential of COMPOSIO.</h2>
+              <p class="plus-sub">Upgrade directly in the App Store to remove daily limits and get deeper product and nutrition analysis.</p>
+            </div>
+
+            <div class="plus-perks">
+              <div class="plus-perk"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>Unlimited scans</div>
+              <div class="plus-perk"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>Detailed ingredient &amp; product analysis</div>
+              <div class="plus-perk"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>AI-powered label &amp; meal insights</div>
+              <div class="plus-perk"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><polyline points="20 6 9 17 4 12"/></svg>Full product details &amp; nutrition insights</div>
+            </div>
+
+            <div>
+              <a href="https://apps.apple.com/us/app/6766602201" class="btn btn--primary" target="_blank" rel="noopener noreferrer">
+                Get COMPOSIO Plus →
+              </a>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 9: PRIVACY & TRUST -->
+    <section class="section" id="privacy">
+      <div class="container">
+        <div class="section-header section-header--center reveal">
+          <span class="eyebrow">Privacy &amp; Trust</span>
+          <h2 class="section-title">Designed With <span class="gradient-text">Respect for Your Privacy</span></h2>
+          <p class="section-lead">
+            COMPOSIO keeps your personal scan library, nutrition diary, weight history, and preferences stored locally on your iPhone, with no mandatory account registration.
+          </p>
+        </div>
+
+        <div class="privacy-grid">
+          <article class="privacy-card reveal">
+            <div class="privacy-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="5" y="2" width="14" height="20" rx="2"/><line x1="12" y1="18" x2="12.01" y2="18"/></svg>
+            </div>
+            <h3 class="privacy-card__title">Local Personal History</h3>
+            <p class="privacy-card__text">Your scanned product cards, nutrition profile, meals, and weight entries are stored on your device using standard iOS storage, and you can delete them anytime.</p>
+          </article>
+
+          <article class="privacy-card reveal reveal--delay-1">
+            <div class="privacy-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></svg>
+            </div>
+            <h3 class="privacy-card__title">Transparent Processing</h3>
+            <p class="privacy-card__text">On-device text recognition handles label reading, while select AI-assisted analysis and translation features use encrypted network requests strictly to return your results.</p>
+          </article>
+
+          <article class="privacy-card reveal reveal--delay-2">
+            <div class="privacy-card__icon">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            </div>
+            <h3 class="privacy-card__title">Clear Controls &amp; Policy</h3>
+            <p class="privacy-card__text">Subscriptions are managed securely through Apple's App Store, and optional permissions (camera, photos, notifications) stay under your control in iOS Settings.</p>
+          </article>
+        </div>
+
+        <div style="text-align:center;" class="reveal">
+          <a href="privacy.html" class="btn btn--ghost">Read Full Privacy Policy →</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SECTION 10: FINAL CTA -->
+    <section class="section section--compact">
+      <div class="container">
+        <div class="final-cta reveal">
+          <div class="final-cta__icon">
+            <img src="icon.png" alt="COMPOSIO app icon" />
+          </div>
+          <h2 class="final-cta__title">Make Every Choice <span class="gradient-text">a Smarter One.</span></h2>
+          <p class="final-cta__desc">
+            Understand your products, take control of your nutrition, and make progress toward your goals with COMPOSIO.
+          </p>
+          <a href="https://apps.apple.com/us/app/6766602201" class="btn btn--apple" target="_blank" rel="noopener noreferrer">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+            <span class="btn--apple-text">
+              <span class="btn--apple-small">Download COMPOSIO on the</span>
+              <span class="btn--apple-big">App Store</span>
+            </span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- SUPPORT -->
+    <section class="section" id="support">
+      <div class="container">
+        <div class="support__inner reveal">
+          <span class="eyebrow">Support</span>
+          <h2 class="section-title">Contact Support</h2>
+          <p class="section-lead">Have a question, suggestion, or found an issue? Send us a message and our team will get back to you.</p>
+          <form class="support__form" id="supportForm">
+            <div class="form__group">
+              <label class="form__label" for="userEmail">Your Email</label>
+              <input class="form__input" type="email" id="userEmail" placeholder="you@example.com" required />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="userMessage">Message</label>
+              <textarea class="form__input form__textarea" id="userMessage" placeholder="Describe your question or feedback..." required rows="5"></textarea>
+            </div>
+            <button class="btn btn--primary form__submit" type="submit">Send Message</button>
+            <div class="form__success" id="formSuccess">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"/></svg>
+              Mail draft opened! We'll reply to your inbox shortly.
+            </div>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
 
   <!-- FOOTER -->
   <footer class="footer">
     <div class="footer__inner">
       <div class="footer__brand">
-        <span class="footer__logo">✦ Composio</span>
-        <span class="footer__copy">© 2026 Composio. All rights reserved.</span>
+        <span class="footer__logo">COMPOSIO · Pixaro Studio</span>
+        <span class="footer__copy">© 2026 Pixaro Studio. All rights reserved.</span>
       </div>
       <div class="footer__links">
+        <a href="../../apps.html" class="footer__link">Our Apps</a>
         <a href="privacy.html" class="footer__link">Privacy Policy</a>
         <a href="#support" class="footer__link">Support</a>
       </div>
     </div>
   </footer>
 
-  <script>
-    const revealEls = document.querySelectorAll('.reveal');
-    const observer = new IntersectionObserver((entries) => {
-      entries.forEach(e => { if (e.isIntersecting) e.target.classList.add('visible'); });
-    }, { threshold: 0.10 });
-    revealEls.forEach(el => observer.observe(el));
-
-    document.getElementById('supportForm')?.addEventListener('submit', function(e) {
-      e.preventDefault();
-      const email = document.getElementById('userEmail').value;
-      const msg   = document.getElementById('userMessage').value;
-      window.location.href = `mailto:pixarostudio@outlook.com?subject=Composio Support&body=${encodeURIComponent(msg)}%0A%0AFrom: ${encodeURIComponent(email)}`;
-      document.getElementById('formSuccess').style.display = 'flex';
-    });
-  </script>
+  <script src="js/main.js"></script>
 </body>
 </html>
